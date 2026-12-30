@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "donuttracker",
+  "version": "1.0.0",
+  "name": "Donut Investment Tracker",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.giorgos.donuttracker.DonutTracker"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
